@@ -1,0 +1,33 @@
+date,description,amount,type
+2025-07-01,Salary Credit,40000,Credit
+2025-07-02,DMart Grocery,-2500,Debit
+2025-07-03,Swiggy Order,-420,Debit
+2025-07-04,Uber Ride,-210,Debit
+2025-07-05,Electricity Bill,-1800,Debit
+2025-07-06,Netflix Subscription,-649,Debit
+2025-07-07,Pharmacy,-350,Debit
+2025-07-08,Amazon Purchase,-999,Debit
+2025-07-10,Metro Card Recharge,-500,Debit
+2025-07-12,Restaurant Dinner,-1200,Debit
+2025-07-15,Internet Bill,-799,Debit
+2025-07-18,Fuel,-1500,Debit
+2025-07-21,Bookmyshow,-450,Debit
+2025-07-25,Medical Checkup,-1200,Debit
+2025-07-28,Coursera Course,-2000,Debit
+2025-07-30,UPI Transfer,-1000,Debit
+2025-08-01,Salary Credit,40000,Credit
+2025-08-02,Big Bazaar Grocery,-2800,Debit
+2025-08-03,Zomato Order,-560,Debit
+2025-08-04,Uber Ride,-230,Debit
+2025-08-05,Water Bill,-500,Debit
+2025-08-06,Prime Video,-299,Debit
+2025-08-07,Apollo Pharmacy,-600,Debit
+2025-08-08,Flipkart Purchase,-1499,Debit
+2025-08-10,Metro Card Recharge,-600,Debit
+2025-08-12,Cafe Brunch,-900,Debit
+2025-08-15,Broadband Bill,-799,Debit
+2025-08-18,Fuel,-1600,Debit
+2025-08-21,Hotstar,-149,Debit
+2025-08-25,Doctor Visit,-900,Debit
+2025-08-28,Udemy Course,-449,Debit
+2025-08-30,UPI Transfer,-1500,Debit
